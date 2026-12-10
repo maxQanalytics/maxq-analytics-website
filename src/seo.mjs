@@ -5,7 +5,7 @@
 export const SITE_URL = 'https://www.maxqanalytics.io';
 export const SITE_NAME = 'Maxq Analytics';
 export const DEFAULT_DESCRIPTION =
-  'Agentic analytics on all your data. The open source Semantic Nexus gives your business one source of truth, from raw data to company-wide agentic workflows.';
+  'Agentic analytics done right. The open source Semantic Nexus gives your business one source of truth, from raw data to company-wide agentic workflows.';
 // One plain statement of who Maxq is, for people and for search engines and
 // language models alike. Used as the Organisation description (not shown on
 // any page); keep the wording identical on LinkedIn, GitHub and YouTube.
